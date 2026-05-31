@@ -1,0 +1,9 @@
+SSH Honeypot for educational purposes.
+
+Features:
+- Fake SSH service
+- Login capture
+- Command logging
+- SQLite database
+- Web dashboard
+- Attack statistics
